@@ -1,0 +1,8 @@
+Dataset,Rows,Columns,Missing Values,Duplicate Rows,Memory Usage (MB)
+train,3000888,6,0,0,196.78
+test,28512,5,0,0,1.65
+stores,54,5,0,0,0.0
+oil,1218,2,43,0,0.03
+holidays,350,6,0,0,0.03
+transactions,83488,3,0,0,2.71
+submission,28512,2,0,0,0.44
